@@ -1,0 +1,11 @@
+package Operacao;
+
+import Estrategia.Diretoria;
+
+public class TI {
+    Diretoria diretoria = new Diretoria();
+
+    void teste(){
+        System.out.println(diretoria.missaoDaEmpresa); // public
+    }
+}
